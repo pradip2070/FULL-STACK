@@ -1,0 +1,12 @@
+:root{
+    --primarycolor:#13a653;
+    --secondarycolor:#da3232;
+}
+
+.heading{
+    color: var(--primarycolor);
+}
+
+.btn{
+    background-color: var(--secondarycolor);
+}
