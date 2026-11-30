@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    margin: 10px;
+}
+
+
+.fixed-box{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+}
+
+
+.parent{
+    height: 500px;
+    width: 500px;
+    border: 2px solid red;
+}
+
+
+.child{
+    height: 60%;
+    width: 60%;
+    border: 2px solid blue;
+}
+
+.box{
+    height: 10vh;
+    width: 10vw;
+    border: 5px dotted grey;
+}
+
+.big{
+    height: 500px;
+    width: 500px;
+    border: 2px solid teal;
+    font-size: 10px;
+}
+
+
+.font{
+    font-size: 5em;
+
+}
+
+
+.rem{
+    font-size: 5rem;
+}
+
